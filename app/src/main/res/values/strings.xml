@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Loop Live</string>
+    <string name="empty"></string>
+    <string name="description">Audio playback attribution</string>
+</resources>
